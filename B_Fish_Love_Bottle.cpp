@@ -1,0 +1,45 @@
+#include <bits/stdc++.h>
+using namespace std;
+
+int main()
+{
+    int test;
+    cin >> test;
+    for (int z = 0; z < test; z++)
+    {
+        long long n,m,l1,r1,l2,r2;
+        cin>>n>>m>>l1>>r1>>l2>>r2;
+
+        if(n<=l1)
+        {
+            cout<<"Cat"<<endl;
+        }
+        else{
+            if(n>=l1+1 && m+l1<=l2)
+            {
+                cout<<"Fish"<<endl;
+            }
+            else{
+                if(l1>l2)
+                {
+                    cout<<"Cat"<<endl;
+                }
+                else if(l1==l2 )
+                {
+                    if(n<=m+l1)
+                    {
+                        cout<<"Cat"<<endl;
+                    }
+                    else{
+                        cout<<"Fish"<<endl;
+                    }
+                }
+                else
+                {
+                    cout<<"Fish"<<endl;
+                }
+            }
+        }
+
+    }
+}
